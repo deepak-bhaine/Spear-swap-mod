@@ -1,11 +1,11 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "SPEAR SWAP MOD",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Spear Swap Mod",
+	"description": "This is a Spear swap mod for pvp",
 	"authors": [
-		"Me!"
+		"FALCO YT"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
@@ -31,8 +31,8 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.1",
-		"java": ">=25",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
 		"fabric-api": "*"
 	}
 }
