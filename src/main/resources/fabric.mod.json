@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
-	"id": "Modid",
-	"version": "${version}",
+	"id": "SPEAR SWAP MOD",
+	"version": "${1.21.11}",
 	"name": "Spear Swap Mod",
 	"description": "This is a Spear swap mod for pvp",
 	"authors": [
